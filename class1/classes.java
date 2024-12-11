@@ -4,7 +4,7 @@ public class classes{
         // s1.name = "Aman";
         // s1.email = "aman@email.com";
         s1.phone = "99xxx";
-        s1.age = 17;
+        s1.age = 18;
 
         student s2 = new student("Naman", "naman@email.com"
         );
