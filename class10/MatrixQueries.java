@@ -30,9 +30,9 @@ public class MatrixQueries {
             }
         }
 
-        // for (int i=0; i<psMatrix.length; i++) {
-        //     System.out.println(Arrays.toString(psMatrix[i]));
-        // }
+        for (int i=0; i<psMatrix.length; i++) {
+            System.out.println(Arrays.toString(psMatrix[i]));
+        }
 
         //Prefix sum matrix formation upto this point
 
